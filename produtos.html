@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Produtos | BRANFIX</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BRAN<span>FIX</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html" class="active">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="catalog-title">
+            <h2>CATÁLOGO <span>BRANFIX</span></h2>
+            <p>Linha Profissional de Cuidados Automotivos</p>
+        </div>
+
+        <section class="products-grid">
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/f50.jpeg" alt="F50">
+                </div>
+                <div class="product-details">
+                    <h3>Shampoo Extra F50</h3>
+                    <span class="product-price" id="price-f50">R$ 95,00</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-f50" class="volume-selector" onchange="updatePriceDisplay('f50', 95.00)">
+                            <option value="500 ML">500 ML</option>
+                            <option value="1 LITRO" selected>1 LITRO</option>
+                            <option value="5 LITROS">5 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-f50" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('Shampoo Extra F50', 95.00, 'vol-f50', 'qty-f50')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/fs40.jpeg" alt="FS40">
+                </div>
+                <div class="product-details">
+                    <h3>Desincrustante Ácido FB-40</h3>
+                    <span class="product-price" id="price-fs40">R$ 78,00</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-fs40" class="volume-selector" onchange="updatePriceDisplay('fs40', 78.00)">
+                            <option value="1 LITRO" selected>1 LITRO</option>
+                            <option value="5 LITROS">5 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-fs40" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('Selante FS40', 78.00, 'vol-fs40', 'qty-fs40')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/limpavidros.jpeg" alt="Limpa Vidros">
+                </div>
+                <div class="product-details">
+                    <h3>Limpa Vidros Cristalizado</h3>
+                    <span class="product-price" id="price-vidros">R$ 35,90</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-vidros" class="volume-selector" onchange="updatePriceDisplay('vidros', 35.90)">
+                            <option value="500 ML">500 ML</option>
+                            <option value="1 LITRO" selected>1 LITRO</option>
+                            <option value="5 LITROS">5 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-vidros" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('Limpa Vidros', 35.90, 'vol-vidros', 'qty-vidros')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/pneupro.jpeg" alt="Pneu Pro">
+                </div>
+                <div class="product-details">
+                    <h3>Pretinho Pneu Pro</h3>
+                    <span class="product-price" id="price-pneu">R$ 42,00</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-pneu" class="volume-selector" onchange="updatePriceDisplay('pneu', 42.00)">
+                            <option value="500 ML">500 ML</option>
+                            <option value="1 LITRO" selected>1 LITRO</option>
+                            <option value="5 LITROS">5 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-pneu" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('Pneu Pro', 42.00, 'vol-pneu', 'qty-pneu')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/silicone.jpeg" alt="Silicone">
+                </div>
+                <div class="product-details">
+                    <h3>Silicone Gel Premium</h3>
+                    <span class="product-price" id="price-silicone">R$ 28,50</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-silicone" class="volume-selector" onchange="updatePriceDisplay('silicone', 34,90)">
+                            <option value="300 GRAMAS">300 GRAMAS</option>
+                            <option value="2,8 LITROS" selected>2,8 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-silicone" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('Silicone Gel', 28.50, 'vol-silicone', 'qty-silicone')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/vmax.jpeg" alt="VMax">
+                </div>
+                <div class="product-details">
+                    <h3>VMax Ultra Performance</h3>
+                    <span class="product-price" id="price-vmax">R$ 120,00</span>
+                    
+                    <div class="product-controls">
+                        <select id="vol-vmax" class="volume-selector" onchange="updatePriceDisplay('vmax', 120.00)">
+                            <option value="500 ML">500 ML</option>
+                            <option value="1 LITRO" selected>1 LITRO</option>
+                            <option value="5 LITROS">5 LITROS</option>
+                        </select>
+                        <input type="number" id="qty-vmax" value="1" min="1" class="qty-input">
+                    </div>
+
+                    <button onclick="addToCart('VMax Ultra', 120.00, 'vol-vmax', 'qty-vmax')" class="btn-order">Adicionar</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BRANFIX Automotive Store</p>
+    </footer>
+
+    <div id="cart-icon" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: <span id="cart-total-value">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout" onclick="alert('Pedido enviado!')">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

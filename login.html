@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso | IconixCar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark-green">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">Iconix<span>Car</span></div>
+            
+            <div class="auth-tabs" style="display: flex; gap: 20px; margin-bottom: 20px; justify-content: center;">
+                <button id="tab-login" class="btn-link active" style="border:none; background:none; cursor:pointer; font-weight:bold;">Login</button>
+                <button id="tab-register" class="btn-link" style="border:none; background:none; cursor:pointer; color:#666;">Registrar</button>
+            </div>
+
+            <form id="login-form">
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="login-email" placeholder="seu@email.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="login-pass" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-green-main" style="width: 100%; border:none; margin-top:10px;">Entrar</button>
+            </form>
+
+            <form id="register-form" style="display: none;">
+                <div class="input-group">
+                    <label>Nome Completo</label>
+                    <input type="text" id="reg-name" placeholder="Como quer ser chamado?" required>
+                </div>
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="reg-email" placeholder="seu@email.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="reg-pass" placeholder="Crie uma senha" required>
+                </div>
+                <button type="submit" class="btn-green-main" style="width: 100%; border:none; margin-top:10px;">Criar Conta</button>
+            </form>
+
+            <a href="index.html" class="back-link" style="display: block; margin-top: 20px; text-decoration: none; color: #666; font-size: 0.8rem;">Voltar para a loja</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+<div id="custom-alert" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-icon"><i data-lucide="circle-x"></i></div>
+        <h3>Ops! Algo deu errado</h3>
+        <p id="modal-message">Mensagem de erro aqui.</p>
+        <button onclick="closeModal()" class="btn-error-close">Entendi</button>
+    </div>
+</div>
+<div id="success-alert" class="modal-overlay">
+    <div class="modal-content success-border">
+        <div class="modal-icon success-color"><i data-lucide="check-circle"></i></div>
+        <h3>Tudo certo!</h3>
+        <p id="success-message">Sua conta foi criada com sucesso.</p>
+        <button onclick="closeSuccessModal()" class="btn-success-close">Fazer Login</button>
+    </div>
+</div>

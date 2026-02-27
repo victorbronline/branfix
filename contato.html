@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | BRANFIX</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BRAN<span>FIX</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="catalog-title">
+            <h2>FALE COM A <span>BRANFIX</span></h2>
+            <p>Estamos prontos para atender você e seu veículo</p>
+        </div>
+
+        <section class="contact-section">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="icon-circle">📱</div>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>(11) 94390-9078</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon-circle">✉️</div>
+                    <div>
+                        <h4>E-mail</h4>
+                        <p>branfixdistribuidora@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="icon-circle">📍</div>
+                    <div>
+                        <h4>Localização</h4>
+                        <p>São Paulo, SP - Atendimento Nacional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="contact-form" id="formContato">
+                    <div class="form-group">
+                        <label>Nome Completo</label>
+                        <input type="text" id="nomeCliente" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Seu E-mail</label>
+                        <input type="email" id="emailCliente" placeholder="email@exemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensagem</label>
+                        <textarea id="msgCliente" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-send">Enviar para o WhatsApp</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="cep-container">
+            <div class="cep-box">
+                <h3>📦 CALCULAR <span>ENTREGA</span></h3>
+                <p>Digite seu CEP para verificar a disponibilidade de envio.</p>
+                
+                <div class="cep-input-group">
+                    <input type="text" id="cep-input" placeholder="00000-000" maxlength="9">
+                    <button onclick="consultarCep()" class="btn-cep">Consultar</button>
+                </div>
+                
+                <div id="cep-resultado" class="cep-info"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BRANFIX Automotive Store</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
